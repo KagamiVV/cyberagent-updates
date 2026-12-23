@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "version": "2.1.8",
-  "build": 8,
+  "version": "2.1.9",
+  "build": 9,
   "min_launcher": 1,
   "page": "",
   "package": {
-    "url": "game-2.1.8.zip",
-    "size": 8009527,
-    "sha256": "87505103e1cf19c3fe5aa3cba2f5865fbd3b2062e5bbe92418ae86ea7b50c14a"
+    "url": "game-2.1.9.zip",
+    "size": 8614985,
+    "sha256": "2ee842d82a53ac162417e0acc39a4795f5c14013af7b07959e3d83aa4e029ba7"
   }
 }
