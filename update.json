@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "version": "2.1.11",
-  "build": 11,
+  "version": "2.1.12",
+  "build": 12,
   "min_launcher": 1,
   "page": "",
   "package": {
-    "url": "game-2.1.11.zip",
-    "size": 8651952,
-    "sha256": "3c1754948f3be824fee000c3ac663fc26b3c261086d9e991a9f2044ad718ec8a"
+    "url": "game-2.1.12.zip",
+    "size": 8665719,
+    "sha256": "a898a9dbe78c088925d16137e26b12f24ba4a6098089362453ac489295276bd0"
   }
 }
